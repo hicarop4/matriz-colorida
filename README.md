@@ -1,6 +1,7 @@
-# Coloração Automática de Imagens em P&B
-## Transforme suas imagens em preto e branco em obras vibrantes de forma mágica! ✨
-### Este programa em C++ pega uma simples imagem em formato PPM preto e branco e cria uma nova versão cheia de cores, baseada em cálculos matemáticos que garantem uma explosão de tons únicos. 
+# Coloração de imagens em preto e branco
+Programa em C++ que lê uma imagem PPM em preto e branco e gera uma versão colorida, em que a cor de cada pixel depende da distância até o ponto preto mais próximo.
+
+Trabalho acadêmico.
 ------------------------------------------------------------------
 
 <div style="display: flex;">

@@ -2,6 +2,7 @@
 Programa em C++ que lê uma imagem PPM em preto e branco e gera uma versão colorida, em que a cor de cada pixel depende da distância até o ponto preto mais próximo.
 
 Trabalho acadêmico.
+
 ------------------------------------------------------------------
 
 <div style="display: flex;">
